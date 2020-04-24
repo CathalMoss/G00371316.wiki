@@ -6,7 +6,7 @@
 
 ![gmit2](https://github.com/CathalMoss/G00371316/blob/master/src/assets/images/gmit2.png)
 
-
+![gmit3](https://github.com/CathalMoss/G00371316/blob/master/src/assets/images/gmit3.png)
 
 
 
